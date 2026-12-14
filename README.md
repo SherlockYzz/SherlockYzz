@@ -82,11 +82,11 @@
   </tr>
   <tr>
     <td width="50%" align="center">
-      <b>🌻 <a href="https://github.com/SherlockYzz/PVZ-Gemini-4-Argon">Plants vs. Zombies (Clean Architecture 增强版)</a></b><br>
-      <sub>6 大章节 51 关与无尽生存 · 52 种植物 · 25 种全 AI 僵尸 · 59 项自动化单测</sub><br><br>
-      <a href="https://github.com/SherlockYzz/PVZ-Gemini-4-Argon"><img src="https://img.shields.io/badge/Python-Pygame-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"></a>
-      <a href="https://github.com/SherlockYzz/PVZ-Gemini-4-Argon"><img src="https://img.shields.io/badge/Arch-Clean%20Architecture-10b981?style=flat-square" alt="Arch"></a>
-      <a href="https://github.com/SherlockYzz/PVZ-Gemini-4-Argon"><img src="https://img.shields.io/badge/Content-52%20Plants%20%7C%2051%20Levels-f59e0b?style=flat-square" alt="Content"></a>
+      <b>📚 <a href="https://github.com/SherlockYzz/HENU-Final-Review">HENU 期末复习开源资料库 (Final Review Kit)</a></b><br>
+      <sub>河南大学校园开源知识库共建 · C/C++、Web、数据结构与高数备考笔记及自动化校验</sub><br><br>
+      <a href="https://github.com/SherlockYzz/HENU-Final-Review"><img src="https://img.shields.io/badge/Role-Open%20Source%20Contributor-10b981?style=flat-square" alt="Contributor"></a>
+      <a href="https://github.com/SherlockYzz/HENU-Final-Review"><img src="https://img.shields.io/badge/Community-HENU%20Co--Build-6366f1?style=flat-square" alt="HENU"></a>
+      <a href="https://github.com/SherlockYzz/HENU-Final-Review"><img src="https://img.shields.io/badge/Stack-Node.js%20%2F%20CI-f59e0b?style=flat-square" alt="Stack"></a>
     </td>
     <td width="50%" align="center">
       <b>🌌 <a href="https://sherlockyzz.github.io/">SherlockYzz.github.io (交互式 3D 个人主页)</a></b><br>
@@ -97,15 +97,6 @@
     </td>
   </tr>
 </table>
-
----
-
-### 📖 拓展实践与开源生态 (More Practices)
-
-* 🏯 **开封府智慧景区微信小程序** [团队协作 · 数字化服务系统 🔒]  
-  参与官方智慧服务系统研发：设计手绘智慧地图分类标注体系与最短游览路径规划；实现全天节目演出时间轴倒计时；对接 Dify 智能体工作流提供全天候咨询，并参与互动式剧情推理「开封府断案」模块研发。
-* 📚 [**校园开源学习资料知识库 (HENU Review Kit)**](https://github.com/SherlockYzz/HENU-Final-Review)  
-  与同学携手共建的校园开源知识库，系统化整理 C/C++、Web 编程、数据结构及高等数学期末备考思维导图与核心题型解析。
 
 ---
 
