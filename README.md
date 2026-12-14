@@ -6,7 +6,7 @@
 -->
 
 <p align="center">
-  <img src="assets/profile-anime.svg?v=20261127-2" alt="SherlockYzz Personal Profile" width="100%">
+  <img src="assets/profile-anime.svg?v=20261214-1" alt="SherlockYzz Personal Profile" width="100%">
 </p>
 
 <p align="center">
@@ -59,33 +59,34 @@
       <a href="https://hub.xerj.org/contributors/SherlockYzz"><img src="https://img.shields.io/badge/XERJ-Selected%20Reference-6366F1?style=flat-square" alt="XERJ"></a>
       <a href="https://sherlockyzz.github.io/Memories-of-Chinese-Porcelain-Web/"><img src="https://img.shields.io/badge/Demo-3D%20%E5%9C%A8%E7%BA%BF%E5%B1%95%E9%A6%86%20%F0%9F%8F%BA-00f2fe?style=flat-square" alt="Demo"></a>
       <a href="https://github.com/SherlockYzz/Memories-of-Chinese-Porcelain-Web/releases/latest"><img src="https://img.shields.io/badge/Release-v10.0.0-emerald?style=flat-square" alt="Version"></a>
-      <a href="https://github.com/SherlockYzz/Memories-of-Chinese-Porcelain-Web"><img src="https://img.shields.io/badge/Star-⭐%208-ffd700?style=flat-square" alt="Stars"></a>
+      <a href="https://github.com/SherlockYzz/Memories-of-Chinese-Porcelain-Web"><img src="https://img.shields.io/badge/Star-⭐%209-ffd700?style=flat-square" alt="Stars"></a>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <b>🐾 <a href="https://github.com/SherlockYzz/cyber-hajimi-bili">Cyber-Hajimi (赛博养Gemini 伴生代理)</a></b><br>
-      <sub>通用开源架构 · WBI 动态签名 · 三维多模态评分 · 多图动态与 12014 风控自愈</sub><br><br>
+      <b>🎹 <a href="https://github.com/SherlockYzz/quyin-3d-workshop">穹音 3D 乐器工坊 (QuYin 3D Instrument Workshop V07.21)</a></b><br>
+      <sub>8 件 Blender PBR 乐器 · 6 座 3D 音乐厅 · 143 轨真录采样 · 离线 AI 音频扒谱与交响合奏</sub><br><br>
+      <a href="https://sherlockyzz.github.io/quyin-3d-workshop/"><img src="https://img.shields.io/badge/Demo-3D%20%E9%9F%B3%E4%B9%90%E5%8E%85%E5%B7%A5%E5%9D%8A%20%F0%9F%8E%B9-00f2fe?style=flat-square" alt="Demo"></a>
+      <a href="https://github.com/SherlockYzz/quyin-3d-workshop"><img src="https://img.shields.io/badge/Version-V07.21-a855f7?style=flat-square" alt="Version"></a>
+      <a href="https://github.com/SherlockYzz/quyin-3d-workshop"><img src="https://img.shields.io/badge/Stack-Three.js%20%2B%20Blender%205.2-10b981?style=flat-square" alt="Stack"></a>
+      <a href="https://github.com/SherlockYzz/quyin-3d-workshop"><img src="https://img.shields.io/badge/Star-⭐%202-ffd700?style=flat-square" alt="Stars"></a>
+    </td>
+    <td width="50%" align="center">
+      <b>🐾 <a href="https://github.com/SherlockYzz/cyber-hajimi-bili">Cyber-Hajimi (赛博养Gemini v2.2.0)</a></b><br>
+      <sub>Antigravity Sidecar &amp; 控制中心 · JSON Schema 结构化决策 · 动态 WBI 签名 · 12014 风控自愈</sub><br><br>
+      <a href="https://github.com/SherlockYzz/cyber-hajimi-bili"><img src="https://img.shields.io/badge/Version-v2.2.0-a855f7?style=flat-square" alt="Version"></a>
       <a href="https://github.com/SherlockYzz/cyber-hajimi-bili"><img src="https://img.shields.io/badge/Host-Google%20Antigravity-blueviolet?style=flat-square" alt="Antigravity"></a>
       <a href="https://github.com/SherlockYzz/cyber-hajimi-bili"><img src="https://img.shields.io/badge/Python-3.10+-brightgreen?style=flat-square" alt="Python"></a>
-      <a href="https://github.com/SherlockYzz/cyber-hajimi-bili"><img src="https://img.shields.io/badge/Anti--Crawl-Dynamic%20WBI-00A1D6?style=flat-square" alt="WBI"></a>
       <a href="https://github.com/SherlockYzz/cyber-hajimi-bili"><img src="https://img.shields.io/badge/License-MIT-blue?style=flat-square" alt="License"></a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" align="center">
       <b>🌻 <a href="https://github.com/SherlockYzz/PVZ-Gemini-4-Argon">Plants vs. Zombies (Clean Architecture 增强版)</a></b><br>
       <sub>6 大章节 51 关与无尽生存 · 52 种植物 · 25 种全 AI 僵尸 · 59 项自动化单测</sub><br><br>
       <a href="https://github.com/SherlockYzz/PVZ-Gemini-4-Argon"><img src="https://img.shields.io/badge/Python-Pygame-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"></a>
       <a href="https://github.com/SherlockYzz/PVZ-Gemini-4-Argon"><img src="https://img.shields.io/badge/Arch-Clean%20Architecture-10b981?style=flat-square" alt="Arch"></a>
       <a href="https://github.com/SherlockYzz/PVZ-Gemini-4-Argon"><img src="https://img.shields.io/badge/Content-52%20Plants%20%7C%2051%20Levels-f59e0b?style=flat-square" alt="Content"></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <b>🏮 <a href="https://github.com/SherlockYzz/mid-autumn-celebration">华夏岁时盛典 (Festival Suite)</a></b><br>
-      <sub>东方像素风 · C++17 控制台超分渲染 · HTML5 动力学粒子群交互</sub><br><br>
-      <a href="https://sherlockyzz.github.io/mid-autumn-celebration/"><img src="https://img.shields.io/badge/Demo-%E5%9C%A8%E7%BA%BF%E6%B8%B8%E5%9B%AD%20%F0%9F%8C%90-a855f7?style=flat-square" alt="Demo"></a>
-      <a href="https://github.com/SherlockYzz/mid-autumn-celebration"><img src="https://img.shields.io/badge/Stack-C%2B%2B17%20%2F%20WebGL-blue?style=flat-square" alt="Stack"></a>
-      <a href="https://github.com/SherlockYzz/mid-autumn-celebration"><img src="https://img.shields.io/badge/Star-⭐%201-ffd700?style=flat-square" alt="Stars"></a>
     </td>
     <td width="50%" align="center">
       <b>🌌 <a href="https://sherlockyzz.github.io/">SherlockYzz.github.io (交互式 3D 个人主页)</a></b><br>
@@ -105,8 +106,6 @@
   参与官方智慧服务系统研发：设计手绘智慧地图分类标注体系与最短游览路径规划；实现全天节目演出时间轴倒计时；对接 Dify 智能体工作流提供全天候咨询，并参与互动式剧情推理「开封府断案」模块研发。
 * 📚 [**校园开源学习资料知识库 (HENU Review Kit)**](https://github.com/SherlockYzz/HENU-Final-Review)  
   与同学携手共建的校园开源知识库，系统化整理 C/C++、Web 编程、数据结构及高等数学期末备考思维导图与核心题型解析。
-* 📐 [**常微分方程（ODE）知识梳理与题型总结**](https://github.com/SherlockYzz/Self-summary-of-Differential-Equations)  
-  高等数学与考研常微分方程方法笔记，附带离线 MathJax 高清公式体系。
 
 ---
 

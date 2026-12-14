@@ -498,33 +498,33 @@
         </g>
       </g>
 
-      <!-- Card 2: Cyber-Hajimi 赛博养Gemini -->
+      <!-- Card 2: 穹音 3D 乐器工坊 V07.21 -->
       <g transform="translate(259, 0)">
         <rect width="242" height="238" rx="18" ry="18" fill="url(#card-bg)" stroke="#a855f7" stroke-width="1.5" filter="url(#card-shadow)"/>
         <rect width="242" height="238" rx="18" ry="18" fill="url(#card-sheen)"/>
         <path d="M 0,18 Q 0,0 18,0 L 224,0 Q 242,0 242,18 L 242,38 L 0,38 Z" fill="url(#neon-violet)" opacity="0.94"/>
         <line x1="20" y1="1.2" x2="222" y2="1.2" stroke="url(#glass-top-edge)" stroke-width="1.2"/>
-        <text x="121" y="24" text-anchor="middle" class="font-title font-mono" font-size="11.5" font-weight="700" fill="#ffffff" letter-spacing="0.4">✦ 多模态开源伴生代理 ✦</text>
+        <text x="121" y="24" text-anchor="middle" class="font-title font-mono" font-size="11.5" font-weight="700" fill="#ffffff" letter-spacing="0.4">✦ 3D 乐器演奏与 AI 扒谱 ✦</text>
         
-        <text x="18" y="66" class="font-title" font-size="15.5" fill="#ffffff">🐾 赛博养Gemini</text>
-        <text x="18" y="85" class="font-sub font-mono" font-size="10.5" fill="#c084fc">Cyber-Hajimi · 零成本驱动</text>
+        <text x="18" y="66" class="font-title" font-size="15.5" fill="#ffffff">🎹 穹音 3D 乐器工坊</text>
+        <text x="18" y="85" class="font-sub font-mono" font-size="10.5" fill="#c084fc">QuYin Workshop · V07.21</text>
         
         <g transform="translate(18, 97)">
           <rect width="100" height="19" rx="9.5" ry="9.5" fill="#2d133a" stroke="#c084fc" stroke-width="0.7" stroke-opacity="0.5"/>
-          <text x="50" y="13" text-anchor="middle" class="font-sub font-mono" font-size="9" fill="#e879f9">动态 WBI 防爬</text>
+          <text x="50" y="13" text-anchor="middle" class="font-sub font-mono" font-size="9" fill="#e879f9">8 件 PBR 乐器</text>
           
           <rect x="106" y="0" width="100" height="19" rx="9.5" ry="9.5" fill="#1a1c3b" stroke="#818cf8" stroke-width="0.7" stroke-opacity="0.5"/>
-          <text x="156" y="13" text-anchor="middle" class="font-sub font-mono" font-size="9" fill="#a5b4fc">三维多模态评分</text>
+          <text x="156" y="13" text-anchor="middle" class="font-sub font-mono" font-size="9" fill="#a5b4fc">AI 音频转谱</text>
         </g>
 
-        <text x="18" y="135" class="font-body" font-size="11" fill="#e2e8f0">• Antigravity 原生零成本驱动</text>
-        <text x="18" y="153" class="font-body" font-size="11" fill="#cbd5e1">• CC 字幕+雪碧图+弹幕深度品鉴</text>
-        <text x="18" y="171" class="font-body" font-size="11" fill="#cbd5e1">• 专栏/直播巡航与 12014 自愈</text>
-        <text x="18" y="189" class="font-sub" font-size="11" fill="#e9d5ff">• 通用开源架构，早晚双本手记</text>
+        <text x="18" y="135" class="font-body" font-size="11" fill="#e2e8f0">• 8 件 PBR 乐器 + 6 座 3D 剧场</text>
+        <text x="18" y="153" class="font-body" font-size="11" fill="#cbd5e1">• 143 轨真录采样 · 2~8 声部合奏</text>
+        <text x="18" y="171" class="font-body" font-size="11" fill="#cbd5e1">• MP3/WAV 离线 AI 密度自适应扒谱</text>
+        <text x="18" y="189" class="font-sub" font-size="11" fill="#e9d5ff">• 简谱/五线谱双谱 · 视频成片导出</text>
 
         <g transform="translate(18, 204)">
           <rect width="206" height="22" rx="11" ry="11" fill="#1e1233" stroke="#a855f7" stroke-width="0.9"/>
-          <text x="103" y="15" text-anchor="middle" class="font-sub font-mono" font-size="10.5" fill="#d8b4fe">🤖 MIT 开源 · 通用架构版</text>
+          <text x="103" y="15" text-anchor="middle" class="font-sub font-mono" font-size="10.5" fill="#fde047">⭐ 2 Stars · V07.21 正式版</text>
         </g>
       </g>
 
@@ -554,7 +554,7 @@
 
         <g transform="translate(18, 204)">
           <rect width="206" height="22" rx="11" ry="11" fill="#0d2236" stroke="#00f2fe" stroke-width="0.9"/>
-          <text x="103" y="15" text-anchor="middle" class="font-sub font-mono" font-size="10.5" fill="#7dd3fc">⭐ 8 Stars · v10.0.0 正式版</text>
+          <text x="103" y="15" text-anchor="middle" class="font-sub font-mono" font-size="10.5" fill="#7dd3fc">⭐ 9 Stars · v10.0.0 正式版</text>
         </g>
       </g>
     </g>
