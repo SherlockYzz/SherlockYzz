@@ -98,12 +98,12 @@
   </tr>
   <tr>
     <td width="100%" colspan="2" align="center">
-      <b>🌻 <a href="https://github.com/SherlockYzz/PVZ-Gemini-4-Argon">Plants vs. Zombies · Clean Architecture 增强版</a></b><br>
-      <sub>原版 49 种植物全齐 + 8 株自创强化植物（共 57 种）· 6 章 51 关与无尽生存 · 25 种僵尸全 AI · 数据驱动 JSON 配置</sub><br><br>
-      <a href="https://github.com/SherlockYzz/PVZ-Gemini-4-Argon"><img src="https://img.shields.io/badge/Plants-57%20(Original%2049%20%2B%208)-22c55e?style=flat-square" alt="Plants"></a>
-      <a href="https://github.com/SherlockYzz/PVZ-Gemini-4-Argon"><img src="https://img.shields.io/badge/Levels-6%20Chapters%20%C2%B7%2051%20Levels-84cc16?style=flat-square" alt="Levels"></a>
-      <a href="https://github.com/SherlockYzz/PVZ-Gemini-4-Argon"><img src="https://img.shields.io/badge/Stack-Python%203%20%2B%20Pygame-3776ab?style=flat-square" alt="Stack"></a>
-      <a href="https://github.com/SherlockYzz/PVZ-Gemini-4-Argon"><img src="https://img.shields.io/badge/Tests-69%20Passed-10b981?style=flat-square" alt="Tests"></a>
+      <b>🌻 Plants vs. Zombies · Clean Architecture 增强版（私有项目）</b><br>
+      <sub>原版 49 种植物全齐 + 10 株自创/杂交强化植物（共 59 种）· 6 章 51 关与无尽生存 · 29 种僵尸全 AI · 数据驱动 JSON 配置</sub><br><br>
+      <img src="https://img.shields.io/badge/Plants-59%20(Original%2049%20%2B%2010)-22c55e?style=flat-square" alt="Plants">
+      <img src="https://img.shields.io/badge/Levels-6%20Chapters%20%C2%B7%2051%20Levels-84cc16?style=flat-square" alt="Levels">
+      <img src="https://img.shields.io/badge/Stack-Python%203%20%2B%20Pygame-3776ab?style=flat-square" alt="Stack">
+      <img src="https://img.shields.io/badge/Tests-90%20Passed-10b981?style=flat-square" alt="Tests">
     </td>
   </tr>
 </table>
