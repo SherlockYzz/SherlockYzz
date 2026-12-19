@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(max-width: 768px)" srcset="assets/profile-mobile.svg?v=20261219-7">
-    <img src="assets/profile-anime.svg?v=20261219-7" alt="SherlockYzz（折木柯南）— 把代码、音乐与二次元做成可以走进去的世界：About、兴趣爱好、Selected Works（穹音 QuYin V10.0、天青泥火、AI 二次元桌宠、Cyber-Hajimi、3D 个人主页）、Toolbox 与链接，全部在一张动态 SVG 里" width="100%">
+    <source media="(max-width: 768px)" srcset="assets/profile-mobile.svg?v=20261219-11">
+    <img src="assets/profile-anime.svg?v=20261219-11" alt="SherlockYzz（折木柯南）— 把代码、音乐与二次元做成可以走进去的世界：About、兴趣爱好、Selected Works（AI 二次元桌宠 v8.1 ★10、天青泥火 v10.0 ★10、穹音 QuYin V10.0 ★3、Cyber-Hajimi v2.2 ★1、3D 个人主页 ★1、河大期末复习（与同学共建 jry21223/HENU-Final-Review）★33）、Toolbox 与链接，全部在一张动态 SVG 里" width="100%">
   </picture>
 </p>
 
