@@ -1,125 +1,64 @@
-<!-- 
-  ==============================================================
-  🌸 SherlockYzz (折木柯南) · GitHub Profile
-  河南大学软件学院 · 探寻算法逻辑与二次元交互美学的交汇处
-  ==============================================================
--->
-
 <p align="center">
-  <img src="assets/profile-anime.svg?v=20261214-1" alt="SherlockYzz Personal Profile" width="100%">
+  <picture>
+    <source media="(max-width: 768px)" srcset="assets/profile-mobile.svg?v=20261219-4">
+    <img src="assets/profile-anime.svg?v=20261219-4" alt="SherlockYzz — code, music, anime, interactive worlds" width="100%">
+  </picture>
 </p>
 
 <p align="center">
-  <a href="https://hub.xerj.org/contributors/SherlockYzz"><img src="https://img.shields.io/badge/XERJ_Corpus_Hub-Selected_Contributor-6366F1?style=flat-square&logo=github&logoColor=white" alt="XERJ Contributor"></a>
-  <a href="https://sherlockyzz.github.io/"><img src="https://img.shields.io/badge/Online%20Portfolio-3D%20Interactive%20Site-00f2fe?style=flat-square&logo=safari&logoColor=white" alt="Portfolio"></a>
-  <a href="https://space.bilibili.com/1497345954"><img src="https://img.shields.io/badge/Bilibili-UID%3A%201497345954-ff758c?style=flat-square&logo=bilibili&logoColor=white" alt="Bilibili"></a>
+  <a href="https://sherlockyzz.github.io/"><img src="https://img.shields.io/badge/Portfolio-3D%20Interactive%20Site-22d3ee?style=flat-square" alt="Portfolio"></a>
+  <a href="https://space.bilibili.com/1497345954"><img src="https://img.shields.io/badge/Bilibili-折木柯南-ff7aa2?style=flat-square&logo=bilibili&logoColor=white" alt="Bilibili"></a>
   <a href="https://bangumi.tv/user/sherlockyzz"><img src="https://img.shields.io/badge/Bangumi-sherlockyzz-f09199?style=flat-square" alt="Bangumi"></a>
-  <a href="tencent://message/?uin=38524908"><img src="https://img.shields.io/badge/QQ-38524908-12b7f5?style=flat-square&logo=tencent-qq&logoColor=white" alt="QQ"></a>
-  <img src="https://img.shields.io/badge/Role-%E5%8D%9A%E4%B8%BB%20%C2%B7%20UP%20%E4%B8%BB%20%C2%B7%20%E5%AD%A6%E7%94%9F-a855f7?style=flat-square" alt="Role">
 </p>
 
----
+## 🌸 About
 
-### 🌸 见字如晤 (About Me)
+你好，我是 **SherlockYzz（折木柯南）**，一个喜欢把代码、音乐和二次元揉在一起的学生开发者。
 
-你好，我是 **SherlockYzz（折木柯南）**，现就读于 **河南大学(HENU)软件学院**。
+我着迷于那种「可以走进去」的作品：不只是能用的软件，而是听得见、看得见、玩得起来的交互世界——一座能在浏览器里演奏的 3D 音乐厅、一件能亲手拉坯上釉的宋代瓷器、一个会陪你聊天打游戏的桌宠。严谨的工程逻辑是骨架，视听与交互美学是血肉。
 
-一名正在探索代码、前沿技术以及数字创作的学生开发者。热衷于将严谨的底层代码逻辑与天马行空的视听交互融为一体：
+- 🤖 **AI 与智能体**：多模态交互、AI 漫剧全流程管线（角色一致性、动态分镜、视听合成）、桌面陪伴与自动化工具
+- 🌌 **3D 与 WebGL**：Three.js / Blender 场景、数字文博、乐器与音乐厅、PBR 材质与实时渲染
+- 🎬 **创作**：MAD 漫剪与视听合成，在 B 站以「折木柯南」更新
+- 📐 **正在打磨**：数据结构与算法、操作系统、计算机网络，以及机器学习 / 深度学习的数学基石
 
-* 🎮 **多模态与创意交互**：持续探索 **AI 漫剧全流程管线**（角色一致性、动态分镜与视听合成）、**多模态软件开发**（融合视觉与语音感知），以及 **独立游戏制作与人机交互 (HCI)**；
-* 📐 **算法与科研探索**：当前重点关注**跨模态与多模态技术（视觉-语言理解、多模态交互生成）**；与此同时，沉下心来系统研读机器学习（ML）与深度学习（DL）的核心数学基石与经典理论，踏实打牢底座；
-* 💻 **工程架构与根基**：以 C/C++ 筑牢数据结构与算法功底，日常使用 JavaScript / TypeScript 构筑现代应用与 WebGL 交互，辅以 Python 进行数据处理与多模态智能体实验。
+## 🎐 兴趣爱好
 
----
+- 📺 **ACGN 300+**：偏爱推理智斗、纯爱、日常与京阿尼。喜欢的作品有《辉夜大小姐想让我告白》《冰菓》《轻音少女》《葬送的芙莉莲》《命运石之门》《游戏人生》《路人女主的养成方法》；推加藤惠、雪之下雪乃、千反田爱瑠、樱岛麻衣、牧濑红莉栖。追番记录在 [Bangumi](https://bangumi.tv/user/sherlockyzz)。
+- 🎵 **音乐**：竹笛、小提琴；做 3D 乐器工坊的初衷，就是想让更多人「摸到」乐器。
+- 📖 **阅读与推理**：诗词、本格推理，喜欢公平伏线与逻辑闭环。
+- 🏓 **运动**：乒乓球、游泳。
 
-### 🏆 权威收录与开源荣誉 (Honors & Indexing)
+## ✨ Selected Works
 
-* 🌐 **入选全球 AI 原生代码语料库 (XERJ Corpus Hub)**：  
-  主导研发的宋代古瓷三维数字化研学项目《天青泥火》中，**“3D双器同台对比台、100x物理景深显微镜、AI多光谱应力热力场”**纯前端核心实现获评全球高质量开源范本，已被开源 AI 搜索引擎 **[XERJ](https://github.com/xerj-org/xerj)** 官方正式索引收录：  
-  👉 **[SherlockYzz Contributor Profile @ XERJ Corpus Hub](https://hub.xerj.org/contributors/SherlockYzz)**  
-  *(作为全球开发者与 Coding Agent 解决同类复杂 WebGL 渲染、微距景深着色器与文博数字化交互难题的标杆参考实现 Worked Reference)*
+### 🎹 [穹音 QuYin V10.0](https://github.com/SherlockYzz/quyin-3d-workshop)
+3D 乐器工坊：Blender PBR 建模的多件乐器、3D 音乐厅、真录采样、离线 AI 音频扒谱与合奏。戴上耳机，就能在浏览器里走进一座属于自己的音乐厅。
+👉 [在线体验](https://sherlockyzz.github.io/quyin-3d-workshop/)
 
----
+### 🏺 [天青泥火](https://github.com/SherlockYzz/Memories-of-Chinese-Porcelain-Web)
+宋代古瓷三维研学：真 3D 拉坯青花工坊、双器同台对比、显微观察与 AI 热力场，把博物馆搬进浏览器。
+👉 [在线展馆](https://sherlockyzz.github.io/Memories-of-Chinese-Porcelain-Web/)
 
-### 🌸 核心项目实践录 (Selected Works & Demos)
+### 🦊 [AI 二次元桌宠](https://github.com/SherlockYzz/anime-desktop-pet)
+Live2D + 3D VRM + 精灵表三引擎桌宠：角色陪伴、语音交互与街机小游戏，桌面从此不孤单。
 
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <b>🦊 <a href="https://github.com/SherlockYzz/anime-desktop-pet">AI 二次元桌宠 (Anime Desktop Pet v8.1.0)</a></b><br>
-      <sub>九大零 OOC 角色 · Live2D + 3D VRM + 精灵表三引擎 · 10款街机(含霓虹贪吃蛇) · 133段 CV</sub><br><br>
-      <a href="https://github.com/SherlockYzz/anime-desktop-pet/releases/tag/v8.1.0"><img src="https://img.shields.io/badge/Release-v8.1.0%20CN%2FEN-ff758c?style=flat-square" alt="Release"></a>
-      <a href="https://github.com/SherlockYzz/anime-desktop-pet"><img src="https://img.shields.io/badge/Electron-28.x-blue?style=flat-square" alt="Electron"></a>
-      <a href="https://github.com/SherlockYzz/anime-desktop-pet"><img src="https://img.shields.io/badge/Engines-Live2D%20%2B%20VRM-ff69b4?style=flat-square" alt="Engines"></a>
-      <a href="https://github.com/SherlockYzz/anime-desktop-pet"><img src="https://img.shields.io/badge/Star-⭐%2010-ffd700?style=flat-square" alt="Stars"></a>
-    </td>
-    <td width="50%" align="center">
-      <b>🏺 <a href="https://github.com/SherlockYzz/Memories-of-Chinese-Porcelain-Web">天青泥火 (Tianqing Nihuo v10.0.0)</a></b><br>
-      <sub>真 3D 拉坯青花工坊 · 古琴伴赏与 B站非遗展映 · 全端极速出图 · XERJ 官方收录</sub><br><br>
-      <a href="https://hub.xerj.org/contributors/SherlockYzz"><img src="https://img.shields.io/badge/XERJ-Selected%20Reference-6366F1?style=flat-square" alt="XERJ"></a>
-      <a href="https://sherlockyzz.github.io/Memories-of-Chinese-Porcelain-Web/"><img src="https://img.shields.io/badge/Demo-3D%20%E5%9C%A8%E7%BA%BF%E5%B1%95%E9%A6%86%20%F0%9F%8F%BA-00f2fe?style=flat-square" alt="Demo"></a>
-      <a href="https://github.com/SherlockYzz/Memories-of-Chinese-Porcelain-Web/releases/latest"><img src="https://img.shields.io/badge/Release-v10.0.0-emerald?style=flat-square" alt="Version"></a>
-      <a href="https://github.com/SherlockYzz/Memories-of-Chinese-Porcelain-Web"><img src="https://img.shields.io/badge/Star-⭐%209-ffd700?style=flat-square" alt="Stars"></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <b>🎹 <a href="https://github.com/SherlockYzz/quyin-3d-workshop">穹音 3D 乐器工坊 (QuYin 3D Instrument Workshop V07.21)</a></b><br>
-      <sub>8 件 Blender PBR 乐器 · 6 座 3D 音乐厅 · 143 轨真录采样 · 离线 AI 音频扒谱与交响合奏</sub><br><br>
-      <a href="https://sherlockyzz.github.io/quyin-3d-workshop/"><img src="https://img.shields.io/badge/Demo-3D%20%E9%9F%B3%E4%B9%90%E5%8E%85%E5%B7%A5%E5%9D%8A%20%F0%9F%8E%B9-00f2fe?style=flat-square" alt="Demo"></a>
-      <a href="https://github.com/SherlockYzz/quyin-3d-workshop"><img src="https://img.shields.io/badge/Version-V07.21-a855f7?style=flat-square" alt="Version"></a>
-      <a href="https://github.com/SherlockYzz/quyin-3d-workshop"><img src="https://img.shields.io/badge/Stack-Three.js%20%2B%20Blender%205.2-10b981?style=flat-square" alt="Stack"></a>
-      <a href="https://github.com/SherlockYzz/quyin-3d-workshop"><img src="https://img.shields.io/badge/Star-⭐%202-ffd700?style=flat-square" alt="Stars"></a>
-    </td>
-    <td width="50%" align="center">
-      <b>🐾 <a href="https://github.com/SherlockYzz/cyber-hajimi-bili">Cyber-Hajimi (赛博养Gemini v2.2.0)</a></b><br>
-      <sub>Antigravity Sidecar &amp; 控制中心 · JSON Schema 结构化决策 · 动态 WBI 签名 · 12014 风控自愈</sub><br><br>
-      <a href="https://github.com/SherlockYzz/cyber-hajimi-bili"><img src="https://img.shields.io/badge/Version-v2.2.0-a855f7?style=flat-square" alt="Version"></a>
-      <a href="https://github.com/SherlockYzz/cyber-hajimi-bili"><img src="https://img.shields.io/badge/Host-Google%20Antigravity-blueviolet?style=flat-square" alt="Antigravity"></a>
-      <a href="https://github.com/SherlockYzz/cyber-hajimi-bili"><img src="https://img.shields.io/badge/Python-3.10+-brightgreen?style=flat-square" alt="Python"></a>
-      <a href="https://github.com/SherlockYzz/cyber-hajimi-bili"><img src="https://img.shields.io/badge/License-MIT-blue?style=flat-square" alt="License"></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <b>📚 <a href="https://github.com/SherlockYzz/HENU-Final-Review">HENU 期末复习开源资料库 (Final Review Kit)</a></b><br>
-      <sub>河南大学校园开源知识库共建 · C/C++、Web、数据结构与高数备考笔记及自动化校验</sub><br><br>
-      <a href="https://github.com/SherlockYzz/HENU-Final-Review"><img src="https://img.shields.io/badge/Role-Open%20Source%20Contributor-10b981?style=flat-square" alt="Contributor"></a>
-      <a href="https://github.com/SherlockYzz/HENU-Final-Review"><img src="https://img.shields.io/badge/Community-HENU%20Co--Build-6366f1?style=flat-square" alt="HENU"></a>
-      <a href="https://github.com/SherlockYzz/HENU-Final-Review"><img src="https://img.shields.io/badge/Stack-Node.js%20%2F%20CI-f59e0b?style=flat-square" alt="Stack"></a>
-    </td>
-    <td width="50%" align="center">
-      <b>🌌 <a href="https://sherlockyzz.github.io/">SherlockYzz.github.io (交互式 3D 个人主页)</a></b><br>
-      <sub>WebGL2 超维宇宙与莫比乌斯流形 · 活体精灵桌宠 · 10款 H5 街机实验室 · BGM 音乐盒</sub><br><br>
-      <a href="https://sherlockyzz.github.io/"><img src="https://img.shields.io/badge/Live-Online%20Site%20%E2%9C%A8-00f2fe?style=flat-square" alt="Live"></a>
-      <a href="https://github.com/SherlockYzz/SherlockYzz.github.io"><img src="https://img.shields.io/badge/Stack-WebGL2%20%2F%20Canvas-8b5cf6?style=flat-square" alt="Stack"></a>
-      <a href="https://github.com/SherlockYzz/SherlockYzz.github.io"><img src="https://img.shields.io/badge/Arcade-10%20H5%20Games-ec4899?style=flat-square" alt="Arcade"></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="100%" colspan="2" align="center">
-      <b>🌻 Plants vs. Zombies · Clean Architecture 增强版（私有项目）</b><br>
-      <sub>原版 49 种植物全齐 + 10 株自创/杂交强化植物（共 59 种）· 6 章 51 关与无尽生存 · 29 种僵尸全 AI · 数据驱动 JSON 配置</sub><br><br>
-      <img src="https://img.shields.io/badge/Plants-59%20(Original%2049%20%2B%2010)-22c55e?style=flat-square" alt="Plants">
-      <img src="https://img.shields.io/badge/Levels-6%20Chapters%20%C2%B7%2051%20Levels-84cc16?style=flat-square" alt="Levels">
-      <img src="https://img.shields.io/badge/Stack-Python%203%20%2B%20Pygame-3776ab?style=flat-square" alt="Stack">
-      <img src="https://img.shields.io/badge/Tests-90%20Passed-10b981?style=flat-square" alt="Tests">
-    </td>
-  </tr>
-</table>
+### 🐾 [Cyber-Hajimi](https://github.com/SherlockYzz/cyber-hajimi-bili)
+面向 B 站场景的智能体控制中心与结构化决策实验：让 AI 帮我打理创作与运营的重复劳动。
 
----
+### 🌌 [3D 个人主页](https://sherlockyzz.github.io/)
+WebGL 宇宙、活体桌宠与 H5 街机实验室——我的数字自留地，欢迎来逛。
 
-### 📊 动态与数据足迹 (GitHub Activity)
+### 🌻 Plants vs. Zombies 增强版 *(private)*
+59 种植物、29 种僵尸、6 章 51 关，数据驱动的 Clean Architecture 练习。童年游戏，成年人的工程洁癖。
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SherlockYzz&show_icons=true&theme=radical&hide_border=true&title_color=ff758c&text_color=c084fc&icon_color=00f2fe&bg_color=140d24" height="155" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SherlockYzz&layout=compact&theme=radical&hide_border=true&title_color=ff758c&text_color=c084fc&bg_color=140d24" height="155" alt="Top Langs" />
-</p>
+## 🛠️ Toolbox
 
----
+`C/C++` · `JavaScript / TypeScript` · `Python` · `Java` · `Vue / uni-app` · `Spring` · `Three.js / WebGL` · `Blender` · `Live2D` · `Electron`
 
-<p align="center">
-  <i>🌌「我们生而眺望，自星海尽处回响！」🌌</i><br>
-  <b><span style="color:#00f2fe;">「这一切都是命运石之门的选择。El Psy Congroo！」</span></b>
-</p>
+## 🔗 Find Me
+
+- 📺 Bilibili：[折木柯南](https://space.bilibili.com/1497345954) — MAD 漫剪
+- 📚 Bangumi：[sherlockyzz](https://bangumi.tv/user/sherlockyzz) — 追番与评分
+- 🌌 Portfolio：[sherlockyzz.github.io](https://sherlockyzz.github.io/) — 3D 交互主页
+
+<p align="center"><i>「我们生而眺望，自星海尽处回响。」</i><br><b>El Psy Congroo.</b></p>

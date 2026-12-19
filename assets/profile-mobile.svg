@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1080" viewBox="0 0 800 1080" role="img" aria-label="SherlockYzz — code, music, anime">
+<title>SherlockYzz （折木柯南） — Code × Music × Anime</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1229"/><stop offset=".55" stop-color="#101A3E"/><stop offset="1" stop-color="#0A1026"/></linearGradient>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#141F52"/><stop offset=".55" stop-color="#3A447F"/><stop offset=".85" stop-color="#8A6E96"/><stop offset="1" stop-color="#D9A3AE"/></linearGradient>
+<linearGradient id="tg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F3C3D1"/><stop offset=".55" stop-color="#EDF0FA"/><stop offset="1" stop-color="#A9DCE8"/></linearGradient>
+<radialGradient id="mg"><stop offset="0" stop-color="#F7E9CF" stop-opacity=".55"/><stop offset="1" stop-color="#F7E9CF" stop-opacity="0"/></radialGradient>
+<clipPath id="arch"><path d="M90 520 L90 300 A310 310 0 0 1 710 300 L710 520 Z"/></clipPath>
+<style>
+.serif{font-family:"Songti SC","STSong","Noto Serif CJK SC",Georgia,serif}
+.sans{font-family:-apple-system,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
+.tw{animation:tw 3.6s ease-in-out infinite alternate}@keyframes tw{from{opacity:.2}to{opacity:.95}}
+.petal{animation:fall 11s linear infinite}@keyframes fall{0%{transform:translate(0,0) rotate(0);opacity:0}10%{opacity:.9}100%{transform:translate(-70px,300px) rotate(300deg);opacity:0}}
+.glow{transform-box:fill-box;transform-origin:center;animation:g 7s ease-in-out infinite alternate}@keyframes g{from{opacity:.65;transform:scale(.97)}to{opacity:1;transform:scale(1.06)}}
+.girl{animation:b 6s ease-in-out infinite alternate}@keyframes b{from{transform:translateY(0)}to{transform:translateY(-5px)}}
+.aurora{animation:a 13s ease-in-out infinite alternate}@keyframes a{from{transform:translateX(-24px);opacity:.14}to{transform:translateX(26px);opacity:.26}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style></defs>
+<rect width="800" height="1080" fill="url(#bg)"/>
+<path class="aurora" d="M-40 170 C180 70 420 190 840 80 L840 0 L-40 0Z" fill="#7FC6D9" opacity=".18"/>
+<rect x="24" y="24" width="752" height="1032" fill="none" stroke="#C9B48A" stroke-opacity=".3"/>
+<g clip-path="url(#arch)">
+<rect x="90" y="60" width="620" height="460" fill="url(#sky)"/>
+<circle class="tw" cx="180" cy="150" r="3" fill="#fff"/><circle class="tw" cx="300" cy="110" r="2.4" fill="#F7DCE4" style="animation-delay:1s"/><circle class="tw" cx="560" cy="130" r="3" fill="#fff" style="animation-delay:2s"/><circle class="tw" cx="640" cy="220" r="2.4" fill="#DCE9FF" style="animation-delay:.5s"/><circle class="tw" cx="150" cy="280" r="2.4" fill="#fff" style="animation-delay:1.6s"/>
+<circle class="glow" cx="400" cy="300" r="190" fill="url(#mg)"/><circle cx="400" cy="300" r="112" fill="#F6E8CC"/>
+<path d="M90 470 C210 410 300 430 400 460 C500 490 610 430 710 470 L710 520 L90 520Z" fill="#141E42"/>
+<g class="girl">
+<path d="M338 286 L322 214 L374 258 L400 210 L426 258 L478 214 L462 286 C492 330 496 410 486 478 L462 448 L448 486 L426 452 L400 490 L374 452 L352 486 L338 448 L314 478 C304 410 308 330 338 286Z" fill="#18224C"/>
+<path d="M340 272 L330 232 L364 258Z M460 272 L470 232 L436 258Z" fill="#D98AA3" opacity=".75"/>
+<path d="M486 330 C520 322 548 330 570 348 C542 356 512 352 488 342Z" fill="#C9768F"/>
+<circle cx="478" cy="326" r="10" fill="#F0B9C9"/><circle cx="478" cy="326" r="4" fill="#F3E3C8"/>
+</g>
+<path class="petal" transform="translate(610 170)" d="M0 -12 C6 -4 7 5 0 12 C-7 5 -6 -4 0 -12Z" fill="#F4B8C6"/>
+<path class="petal" transform="translate(520 110)" d="M0 -10 C5 -3 6 4 0 10 C-6 4 -5 -3 0 -10Z" fill="#F8D2DC" style="animation-delay:-4s"/>
+<path class="petal" transform="translate(660 250)" d="M0 -10 C5 -3 6 4 0 10 C-6 4 -5 -3 0 -10Z" fill="#EEA3B8" style="animation-delay:-7s"/>
+</g>
+<path d="M90 520 L90 300 A310 310 0 0 1 710 300 L710 520" fill="none" stroke="#C9B48A" stroke-opacity=".5" stroke-width="2"/>
+<text class="sans" x="400" y="582" font-size="25" letter-spacing="5" fill="#A9B5D6" text-anchor="middle">SHERLOCKYZZ · 折木柯南</text>
+<text class="serif" x="400" y="652" font-size="54" font-weight="600" fill="#EDF0FA" text-anchor="middle">把代码、音乐与二次元</text>
+<text class="serif" x="400" y="722" font-size="54" font-weight="600" fill="url(#tg)" text-anchor="middle">做成可以走进去的世界</text>
+<text class="sans" x="400" y="776" font-size="29" fill="#AEB9D6" text-anchor="middle">AI 智能体 · 3D / WebGL · MAD 漫剪</text>
+<line x1="90" y1="812" x2="710" y2="812" stroke="#5C6C9C" stroke-opacity=".4"/>
+<g class="sans">
+<text x="90" y="874" font-size="36" font-weight="600" fill="#EDF0FA">穹音 QuYin</text>
+<rect x="330" y="842" width="104" height="42" rx="21" fill="none" stroke="#E8A2B6"/><text x="382" y="872" font-size="25" fill="#F0B9C9" text-anchor="middle">V10.0</text>
+<text x="710" y="874" font-size="27" fill="#8D9AC0" text-anchor="end">3D 乐器工坊</text>
+<text x="90" y="936" font-size="36" font-weight="600" fill="#EDF0FA">天青泥火</text>
+<text x="710" y="936" font-size="27" fill="#8D9AC0" text-anchor="end">宋代古瓷三维研学</text>
+<text x="90" y="998" font-size="36" font-weight="600" fill="#EDF0FA">AI 二次元桌宠</text>
+<text x="710" y="998" font-size="27" fill="#8D9AC0" text-anchor="end">Live2D × VRM</text>
+</g>
+</svg>
