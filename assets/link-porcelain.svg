@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="198" height="58" viewBox="0 0 198 58">
+<defs><linearGradient id="bg" y2="1"><stop stop-color="#253665"/><stop offset="1" stop-color="#161838"/></linearGradient></defs>
+<rect x="2" y="2" width="194" height="54" fill="url(#bg)" rx="12" stroke="#8ef0dc" stroke-opacity=".42"/>
+<path transform="translate(14 17) scale(.75)" d="M10 3h12m-10 0c2 7-6 7-6 14q0 5 5 10h10q5-5 5-10c0-7-8-7-6-14M7 16q9 4 18 0" fill="none" stroke="#8ef0dc" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<g font-family="Segoe UI, Microsoft YaHei, PingFang SC, sans-serif">
+<text x="49" y="25" font-size="15" font-weight="700" fill="#8ef0dc">天青泥火</text>
+<text x="49" y="44" font-size="12" fill="#ecf3ff">v10.0.0 · 3D 古瓷</text>
+</g><path d="M174 15h8v8m0-8-8 8" stroke="#8ef0dc" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg>

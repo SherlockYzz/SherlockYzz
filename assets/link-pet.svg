@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="198" height="58" viewBox="0 0 198 58">
+<defs><linearGradient id="bg" y2="1"><stop stop-color="#253665"/><stop offset="1" stop-color="#161838"/></linearGradient></defs>
+<rect x="2" y="2" width="194" height="54" fill="url(#bg)" rx="12" stroke="#ffabcb" stroke-opacity=".42"/>
+<path transform="translate(14 17) scale(.75)" d="M5 10 4 3l7 4h10l7-4-1 7q7 15-11 15T5 10Zm6 5v3m10-3v3m-7 3 2 1.5 2-1.5" fill="none" stroke="#ffabcb" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<g font-family="Segoe UI, Microsoft YaHei, PingFang SC, sans-serif">
+<text x="49" y="25" font-size="15" font-weight="700" fill="#ffabcb">AI 二次元桌宠</text>
+<text x="49" y="44" font-size="12" fill="#ecf3ff">v8.1.0 · Electron</text>
+</g><path d="M174 15h8v8m0-8-8 8" stroke="#ffabcb" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg>
