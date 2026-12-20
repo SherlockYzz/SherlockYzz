@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(max-width: 768px)" srcset="assets/profile-mobile.svg?v=v4-2026">
-    <img src="assets/profile-anime.svg?v=v4-2026" alt="SherlockYzz（折木柯南）GitHub 个人主页：河南大学软件学院在读，关注软件工程、AI 智能体、Three.js / WebGL 计算机图形学、B 站 MAD 漫剪与 ACGN 文化。展示技术栈分组、AI 二次元桌宠、天青泥火、穹音 QuYin、Cyber-Hajimi、河大期末复习资料库与 3D 个人主页等工程实践。" width="100%">
+    <source media="(max-width: 768px)" srcset="assets/profile-mobile.svg?v=v5-2026">
+    <img src="assets/profile-anime.svg?v=v5-2026" alt="SherlockYzz（折木柯南）GitHub 个人主页：河南大学软件学院在读，关注软件工程、AI 智能体、Three.js / WebGL 计算机图形学、B 站 MAD 漫剪与 ACGN 文化。展示技术栈分组、AI 二次元桌宠、天青泥火、穹音 QuYin、Cyber-Hajimi、河大期末复习资料库与 3D 个人主页等工程实践。" width="100%">
   </picture>
 </p>
 
