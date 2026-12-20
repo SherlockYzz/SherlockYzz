@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="198" height="58" viewBox="0 0 198 58">
+<defs><linearGradient id="bg" y2="1"><stop stop-color="#253665"/><stop offset="1" stop-color="#161838"/></linearGradient></defs>
+<rect x="2" y="2" width="194" height="54" fill="url(#bg)" rx="12" stroke="#a0eedc" stroke-opacity=".4"/>
+<path transform="translate(14 17) scale(.75)" d="M10 25V6l18-4v19M10 11l18-4M10 25a4 4 0 1 1-8 0 4 4 0 1 1 8 0m18-4a4 4 0 1 1-8 0 4 4 0 1 1 8 0" fill="none" stroke="#a0eedc" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<g font-family="Segoe UI, Microsoft YaHei, PingFang SC, sans-serif">
+<text x="49" y="25" font-size="15" font-weight="700" fill="#a0eedc">穹音 QuYin</text>
+<text x="49" y="44" font-size="12" fill="#ecf3ff">V10.0</text>
+</g><path d="M174 15h8v8m0-8-8 8" stroke="#a0eedc" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg>

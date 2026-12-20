@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="198" height="58" viewBox="0 0 198 58">
+<defs><linearGradient id="bg" y2="1"><stop stop-color="#253665"/><stop offset="1" stop-color="#161838"/></linearGradient></defs>
+<rect x="2" y="2" width="194" height="54" fill="url(#bg)" rx="12" stroke="#acdfff" stroke-opacity=".4"/>
+<path transform="translate(14 17) scale(.75)" d="M30 16a14 14 0 1 1-28 0 14 14 0 1 1 28 0M11 22l3-9 9-3-3 9-9 3Zm3-9 6 6" fill="none" stroke="#acdfff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<g font-family="Segoe UI, Microsoft YaHei, PingFang SC, sans-serif">
+<text x="49" y="25" font-size="15" font-weight="700" fill="#acdfff">Portfolio</text>
+<text x="49" y="44" font-size="12" fill="#ecf3ff">3D 交互主页</text>
+</g><path d="M174 15h8v8m0-8-8 8" stroke="#acdfff" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg>

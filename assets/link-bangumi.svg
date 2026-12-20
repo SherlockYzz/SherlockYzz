@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="198" height="58" viewBox="0 0 198 58">
+<defs><linearGradient id="bg" y2="1"><stop stop-color="#253665"/><stop offset="1" stop-color="#161838"/></linearGradient></defs>
+<rect x="2" y="2" width="194" height="54" fill="url(#bg)" rx="12" stroke="#c6bcff" stroke-opacity=".4"/>
+<path transform="translate(14 17) scale(.75)" d="M16 2C20-1 25 6 21 11Q31 7 31 15T21 21C27 31 16 36 16 24C14 36 4 31 10 21Q0 24 1 15T11 11Q5 0 16 2M19 16a3 3 0 1 1-6 0 3 3 0 1 1 6 0" fill="none" stroke="#c6bcff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<g font-family="Segoe UI, Microsoft YaHei, PingFang SC, sans-serif">
+<text x="49" y="25" font-size="15" font-weight="700" fill="#c6bcff">Bangumi</text>
+<text x="49" y="44" font-size="12" fill="#ecf3ff">sherlockyzz · 追番记录</text>
+</g><path d="M174 15h8v8m0-8-8 8" stroke="#c6bcff" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg>
